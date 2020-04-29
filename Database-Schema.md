@@ -1,6 +1,6 @@
 ## ERD
 
-![](https://github.com/Jason-MacDonald/SDV701-Project/blob/master/Diagrams/SDV701%20ERD%20v1.PNG)
+![](https://github.com/Jason-MacDonald/SDV701-Project/blob/master/Diagrams/SDV701%20ERD%20v2.PNG)
 
 ## Bike:
 
