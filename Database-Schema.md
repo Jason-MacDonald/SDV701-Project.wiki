@@ -10,7 +10,7 @@
 * _E-Bikes contain a serial number for each individual bike which could optionally be used as an id, however each entity references a number of bikes rather than an individual bike. This provides the ability to apply the quantity based functionality for the project._
 
 ~Each bike **must** include **one** subclass (**usedBike** or **newBike**)~
-_Subclasses removed as outcome of this [issue](https://github.com/Jason-MacDonald/SDV701-Project/issues/4)_
+_Subclasses removed as outcome of [this issue](https://github.com/Jason-MacDonald/SDV701-Project/issues/4)_
 
 Each bike **must** belong to **one** category.
 
