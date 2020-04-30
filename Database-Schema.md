@@ -2,7 +2,7 @@
 
 ![](https://github.com/Jason-MacDonald/SDV701-Project/blob/master/Diagrams/SDV701%20ERD%20v3.PNG)
 
-#Important Notes:
+# Important Notes:
 ## Bike:
 
 **bike id** will **auto increment.** 
