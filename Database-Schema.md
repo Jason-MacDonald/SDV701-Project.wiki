@@ -8,11 +8,22 @@
 
 * _E-Bikes contain a serial number for each individual bike which could optionally be used as an id, however each entity references a number of bikes rather than an individual bike. This provides the ability to apply the quantity based functionality for the project._
 
-Each bike **must** include **one** subclass (**usedBike** or **newBike**)
+~Each bike **must** include **one** subclass (**usedBike** or **newBike**)~
+_Subclasses removed as outcome of this [issue](https://github.com/Jason-MacDonald/SDV701-Project/issues/4)_
 
 Each bike **must** belong to **one** category.
 
 Each bike **can** belong to **one or more** orders. (**bike** is a number of bikes rather than a single bike.) 
+
+## Category:
+
+**name** 
+* Predetermined list of categories as per project requirements.
+
+**description** 
+* Additional category(/label/brand) attribute as per project requirements.
+
+Each category **can** belong to **one or more** bikes.
 
 ## Order:
 
@@ -20,7 +31,7 @@ Each bike **can** belong to **one or more** orders. (**bike** is a number of bik
 
 * _The order system only requires basic functionality. As such a generated invoice number will suffice._
 
-**order price** and **time** 
+**order price** and **invoiceDate** 
 
 * _Each order will be required to maintain a record of price at the time of purchase._
 
