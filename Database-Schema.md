@@ -31,6 +31,6 @@ Each bike **can** belong to **one or more** orders. (**bike** is a number of bik
 Each order **must** have one **bike**. (Project requirements stipulate purchase of a quantity of one bike at a time.)
 
 ## Questions: 
-Should "**bike**" be a child of an introduced "**item**" entity for future sub-classing?
+~Should "**bike**" be a child of an introduced "**item**" entity for future sub-classing?~ _Outside project scope._
 
 
