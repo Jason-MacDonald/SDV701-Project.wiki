@@ -1,4 +1,4 @@
-# Class Diagram v1
+# Class Diagram v1.4
 
 Two main focuses for the first project iteration are: 
 * Ensuring dependency is on the business classes, and
